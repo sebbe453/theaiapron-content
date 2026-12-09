@@ -1037,5 +1037,17 @@
     "date": "2026-12-07",
     "score": 7,
     "issues": []
+  },
+  {
+    "title": "AI Marketing Tools for Photographers in 2026 (That Write Your Captions, Fill Your Enquiry Form, and Make Your Portfolio Work Harder While You're on a Shoot)",
+    "date": "2026-12-09",
+    "score": 4,
+    "issues": [
+      "Post is incomplete \u2014 it cuts off mid-sentence ('a lead nurture email for anyone'), making it impossible to assess full word count or bottom line verdict",
+      "No tool recommendations with real pricing are included \u2014 the only tool mentioned is ChatGPT with no pricing details, and no other specific tools are recommended",
+      "No honest limitations are listed for any tools \u2014 the post never acknowledges drawbacks or weaknesses of AI tools for photographers",
+      "Missing a direct bottom line verdict \u2014 the post ends abruptly before any conclusion or recommendation summary",
+      "Word count is well under 1,200 words due to the post being cut off, failing the length requirement"
+    ]
   }
 ]
