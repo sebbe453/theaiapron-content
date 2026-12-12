@@ -1049,5 +1049,17 @@
       "Missing a direct bottom line verdict \u2014 the post ends abruptly before any conclusion or recommendation summary",
       "Word count is well under 1,200 words due to the post being cut off, failing the length requirement"
     ]
+  },
+  {
+    "title": "AI Marketing Tools for Accountants & Bookkeepers in 2026 (That Write Your Newsletters, Build Your Authority, and Win New Clients Without You Sounding Like a Corporate Brochure)",
+    "date": "2026-12-12",
+    "score": 5,
+    "issues": [
+      "Post is incomplete \u2014 cuts off mid-sentence during the ChatGPT Plus limitation section, making it impossible to assess full word count, all tool limitations, or all pricing",
+      "Cannot verify word count meets 1,200-1,800 requirement as post is unfinished",
+      "Cannot confirm every tool has an honest limitation since only one tool is partially introduced and its limitation is cut off",
+      "Cannot confirm all tool recommendations include real pricing since only one tool's pricing is visible \u2014 additional tools may be missing or incomplete",
+      "No bottom line verdict present \u2014 post ends abruptly before any conclusion or direct recommendation"
+    ]
   }
 ]
